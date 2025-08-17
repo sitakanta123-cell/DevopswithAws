@@ -1,0 +1,1 @@
+{"timestamp":10125,"category":"perf","name":"page_load","extra":{"lcp_time":"5490","fcp_time":"5566","redirect_time":"1700","js_exec_time":"1451","load_time":"10119","redirect_count":"1","glean_timestamp":"1745239481133","http_ver":"2","using_webdriver":"false","load_type":"NORMAL","response_time":"2085"},"execution_counter":10}

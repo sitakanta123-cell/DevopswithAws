@@ -1,0 +1,2 @@
+{"timestamp":14240,"category":"browser.usage","name":"interaction","extra":{"source":"content-context","glean_timestamp":"1737982071738","widget_id":"context-savepage","flow_id":"{1c31c12c-37a7-4cec-a8ab-1aa878e856db}"},"execution_counter":25}
+{"timestamp":3134,"category":"glean","name":"restarted","extra":{"glean_timestamp":"1745239474142","glean.startup.date":"2025-04-21T18:14+05:30"},"execution_counter":26}
